@@ -102,6 +102,7 @@ A simple web tool for saving Instagram content.
   <img src="https://img.shields.io/badge/Nuxt-111827?style=for-the-badge&logo=nuxt&logoColor=00DC82" alt="Nuxt" />
   <img src="https://img.shields.io/badge/Pinia-111827?style=for-the-badge&logo=pinia&logoColor=FFD859" alt="Pinia" />
   <img src="https://img.shields.io/badge/Laravel-111827?style=for-the-badge&logo=laravel&logoColor=FF2D20" alt="Laravel" />
+  <img src="./assets/filament-badge.svg" alt="Filament" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-111827?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
 </p>
 
@@ -137,6 +138,25 @@ A simple web tool for saving Instagram content.
   <img src="https://img.shields.io/badge/Railway-111827?style=for-the-badge&logo=railway&logoColor=FFFFFF" alt="Railway" />
 </p>
 
+### Minecraft Server Development
+
+<p align="left">
+  <img src="./assets/minecraft-server-badge.svg" alt="Minecraft Server Administration" />
+  <img src="https://img.shields.io/badge/Server_Scripting-111827?style=for-the-badge&logo=gnubash&logoColor=E6F7FF" alt="Server Scripting" />
+  <img src="./assets/plugin-configuration-badge.svg" alt="Plugin Configuration" />
+  <img src="https://img.shields.io/badge/Server_Customization-111827?style=for-the-badge&logo=craftcms&logoColor=F59E0B" alt="Server Customization" />
+  <img src="https://img.shields.io/badge/YAML-111827?style=for-the-badge&logo=yaml&logoColor=FF6B6B" alt="YAML" />
+  <img src="https://img.shields.io/badge/Skript-111827?style=for-the-badge&logo=script&logoColor=67E8F9" alt="Skript" />
+  <img src="https://img.shields.io/badge/Spigot-111827?style=for-the-badge&logo=spigotmc&logoColor=F4A261" alt="Spigot" />
+  <img src="./assets/papermc-badge.svg" alt="PaperMC" />
+</p>
+
+### Cybersecurity Fundamentals
+
+<p align="left">
+  🐉 Kali Linux | 🌐 Network Security | 📶 Wireless Security | 🔍 Vulnerability Assessment | 📡 Network Monitoring
+</p>
+
 ---
 
 ## 🧭 How I Work
@@ -168,6 +188,7 @@ A simple web tool for saving Instagram content.
 
 ## 🔭 Currently
 
+- 🚀 Building SaaS products, full stack applications, and internal tools with a focus on reliability and practical value
 - 🛠️ Building and improving **CupTune**, **TikTokSnap**, and **SnapInsta**
 - ⚡ Focused on performance, UI polish, and clean architecture
 - 📖 Learning more about advanced Next.js patterns and TypeScript
