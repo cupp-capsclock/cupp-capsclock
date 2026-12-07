@@ -12,7 +12,7 @@
   <a href="https://github.com/mkdircup"><img src="https://img.shields.io/badge/GitHub-mkdircup-181717?logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://cuptunees.vercel.app"><img src="https://img.shields.io/badge/CupTune-Live_Demo-0e75b6?logo=vercel&logoColor=white" alt="CupTune Live Demo" /></a>
   <img src="https://komarev.com/ghpvc/?username=mkdircup&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-  <img src="https://img.shields.io/github/followers/mkdircup?label=Followers&style=flat&logo=github" alt="Followers" />
+  <img src="https://img.shields.io/badge/Status-Open_to_Collaborate-2ea44f?style=flat&logo=githubsponsors&logoColor=white" alt="Open to Collaborate" />
 </p>
 
 ---
