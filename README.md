@@ -42,7 +42,9 @@ More projects are available at **[github.com/mkdircup](https://github.com/mkdirc
 ## 🧰 Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite,nodejs,express,npm,git,github,vscode,vercel,cloudflare,mongodb,postgres,firebase,supabase,figma,postman&theme=dark&perline=11" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite,nodejs,express,npm,git,github,vscode,cloudflare,mongodb,postgres,firebase,supabase,figma,postman&theme=dark&perline=11" alt="Tech Stack" />
+  <br />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
 </p>
 
 ---
