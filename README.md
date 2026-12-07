@@ -127,6 +127,22 @@ A simple web tool for saving Instagram content.
 
 ---
 
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=USERNAME&hide_border=true&background=00000000&ring=22D3EE&fire=38BDF8&currStreakLabel=E6F7FF&sideLabels=94A3B8&currStreakNum=E6F7FF&sideNums=E6F7FF&dates=64748B" alt="GitHub contribution streak" width="100%" />
+</p>
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/USERNAME/USERNAME/output/galaga-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/USERNAME/USERNAME/output/galaga-contribution-graph.svg" />
+    <img src="https://raw.githubusercontent.com/USERNAME/USERNAME/output/galaga-contribution-graph-dark.svg" alt="Galaga contribution graph" width="100%" />
+  </picture>
+</p>
+
+---
+
 ## 🔭 Currently
 
 - 🛠️ Building and improving **CupTune**, **TikTokSnap**, and **SnapInsta**
