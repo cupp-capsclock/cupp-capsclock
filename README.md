@@ -17,22 +17,6 @@
 
 ---
 
-## 📚 Table of Contents
-
-- [About Me](#-about-me)
-- [What I Do](#-what-i-do)
-- [Featured Projects](#-featured-projects)
-- [Project Deep Dive](#-project-deep-dive)
-- [Tech Stack](#-tech-stack)
-- [How I Work](#-how-i-work)
-- [Currently](#-currently)
-- [Roadmap](#-roadmap)
-- [Fun Facts](#-fun-facts)
-- [Let's Collaborate](#-lets-collaborate)
-- [Connect](#-connect)
-
----
-
 ## 👨‍💻 About Me
 
 I'm a web developer focused on turning ideas into polished, working products. I care about clean interfaces, solid performance, and tools people actually enjoy using — from concept to deployment.
