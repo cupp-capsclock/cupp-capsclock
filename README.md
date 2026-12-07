@@ -25,7 +25,6 @@
 - [Project Deep Dive](#-project-deep-dive)
 - [Tech Stack](#-tech-stack)
 - [How I Work](#-how-i-work)
-- [GitHub Stats](#-github-stats)
 - [Currently](#-currently)
 - [Roadmap](#-roadmap)
 - [Fun Facts](#-fun-facts)
@@ -141,19 +140,6 @@ A simple web tool for saving Instagram content.
 4. **Polish matters** — spacing, motion, and small details make a tool feel good.
 5. **Keep the code clean** — readable structure today saves hours tomorrow.
 6. **Ship, listen, improve** — real users give the best roadmap.
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mkdircup&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mkdircup&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mkdircup&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
 
 ---
 
