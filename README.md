@@ -51,34 +51,6 @@ More projects are available at **[github.com/mkdircup](https://github.com/mkdirc
 
 ---
 
-## 🔍 Project Deep Dive
-
-### 🎵 CupTune
-
-A music app built for phones first, but comfortable everywhere.
-
-- **Discovery & playback** — find music and start listening in a couple of taps.
-- **Synced lyrics** — follow along line by line while the track plays.
-- **Local audio support** — play your own audio files straight from your device.
-- **Liquid Glass UI** — soft, translucent, modern visuals with smooth transitions.
-- **PWA ready** — install it to your home screen and use it like a native app.
-- 🔗 **Live demo:** [cuptunees.vercel.app](https://cuptunees.vercel.app)
-
-### 🎬 TikTokSnap
-
-A straightforward web tool for saving TikTok content.
-
-- Paste a link, get your result — no clutter, no confusing steps.
-- Clean, lightweight interface that works well on mobile.
-- Built with speed and simplicity as the top priorities.
-
-### 📸 SnapInsta
-
-A simple web tool for saving Instagram content.
-
-- Fast, minimal flow: paste, process, download.
-- Responsive layout that adapts to any screen size.
-- Same philosophy as TikTokSnap — do one thing and do it well.
 
 ---
 
