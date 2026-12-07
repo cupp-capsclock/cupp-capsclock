@@ -32,7 +32,7 @@ I like projects that start small and simple, then grow through real feedback. Wh
 | Icon | Project | Description |
 |:---:|---|---|
 | <img src="cuptune.png" alt="CupTune" width="64" height="64" /> | **CupTune** | Mobile-first music discovery and playback web app (PWA) with synced lyrics, local audio support, and a Liquid Glass UI. |
-| <img src="tiktoksnap.png" alt="TikTokSnap" width="64" height="64" /> | **TikTokSnap** | Web tool for downloading TikTok content. |
+| <img src="tiktoksnap.png" alt="TikTokSnap" width="64" height="64" /> | **SnapTiktok** | Web tool for downloading TikTok content. |
 | <img src="snapinsta.png" alt="SnapInsta" width="64" height="64" /> | **SnapInsta** | Web tool for downloading Instagram content. |
 
 More projects are available at **[github.com/mkdircup](https://github.com/mkdircup)**.
@@ -42,9 +42,7 @@ More projects are available at **[github.com/mkdircup](https://github.com/mkdirc
 ## 🧰 Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite,nodejs,express,npm,git,github,vscode,cloudflare,mongodb,postgres,firebase,supabase,figma,postman&theme=dark&perline=11" alt="Tech Stack" />
-  <br />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,vite,nodejs,express,npm,git,github,vscode,vercel,cloudflare,mongodb,postgres,firebase,supabase,figma,postman&theme=dark&perline=11" alt="Tech Stack" />
 </p>
 
 ---
