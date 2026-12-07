@@ -17,11 +17,11 @@ I'm a web developer focused on turning ideas into polished, working products. I 
 
 ## 🚀 Featured Projects
 
-| Project | Description |
-|---|---|
-| 🎵 **[CupTune](https://cuptunees.vercel.app)** | Mobile-first music discovery and playback web app (PWA) with synced lyrics, local audio support, and a Liquid Glass UI. |
-| 🎬 **TikTokSnap** | Web tool for downloading TikTok content. |
-| 📸 **SnapInsta** | Web tool for downloading Instagram content. |
+| Icon | Project | Description |
+|:---:|---|---|
+| <img src="assets/cuptune.png" alt="CupTune" width="64" height="64" /> | **[CupTune](https://cuptunees.vercel.app)** | Mobile-first music discovery and playback web app (PWA) with synced lyrics, local audio support, and a Liquid Glass UI. |
+| <img src="assets/tiktoksnap.png" alt="TikTokSnap" width="64" height="64" /> | **TikTokSnap** | Web tool for downloading TikTok content. |
+| <img src="assets/snapinsta.png" alt="SnapInsta" width="64" height="64" /> | **SnapInsta** | Web tool for downloading Instagram content. |
 
 More projects are available at **[github.com/mkdircup](https://github.com/mkdircup)**.
 
@@ -55,6 +55,3 @@ More projects are available at **[github.com/mkdircup](https://github.com/mkdirc
 ---
 
 <p align="center"><sub>Turning random ideas into working projects. ⚡</sub></p>
-
-
-
