@@ -27,18 +27,6 @@ I like projects that start small and simple, then grow through real feedback. Wh
 
 ---
 
-## 🎯 What I Do
-
-| | Focus | What it means |
-|:---:|---|---|
-| 🎨 | **Frontend Development** | Responsive, accessible, and good-looking interfaces — mobile-first by default. |
-| ⚙️ | **Backend & APIs** | Lightweight Node.js / Express services that stay fast and easy to maintain. |
-| 📱 | **Progressive Web Apps** | Installable, offline-friendly web apps that feel native on any device. |
-| 🚀 | **Performance Tuning** | Smaller bundles, faster loads, smoother interactions. |
-| 🧩 | **Web Tools** | Single-purpose utilities that solve one problem really well. |
-
----
-
 ## 🚀 Featured Projects
 
 | Icon | Project | Description |
@@ -85,18 +73,6 @@ More projects are available at **[github.com/mkdircup](https://github.com/mkdirc
 - ⚡ Focused on performance, UI polish, and clean architecture
 - 📖 Learning more about advanced Next.js patterns and TypeScript
 - 🎨 Experimenting with glass-style UI and smooth micro-interactions
-
----
-
-## 🗺️ Roadmap
-
-- [x] Launch CupTune as an installable PWA
-- [x] Release TikTokSnap and SnapInsta
-- [ ] Improve CupTune's discovery and playlist features
-- [ ] Add more offline capabilities to CupTune
-- [ ] Speed up download tools and refine their mobile UX
-- [ ] Explore new web utilities that solve everyday problems
-- [ ] Write about what I learn along the way
 
 ---
 
