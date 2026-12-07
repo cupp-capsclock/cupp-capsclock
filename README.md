@@ -19,7 +19,7 @@ I'm a web developer focused on turning ideas into polished, working products. I 
 
 | Icon | Project | Description |
 |:---:|---|---|
-| <img src="cuptune.png" alt="CupTune" width="64" height="64" /> | **[CupTune](https://cuptunees.vercel.app)** | Mobile-first music discovery and playback web app (PWA) with synced lyrics, local audio support, and a Liquid Glass UI. |
+| <img src="cuptune.png" alt="CupTune" width="64" height="64" /> | **[CupTune]()** | Mobile-first music discovery and playback web app (PWA) with synced lyrics, local audio support, and a Liquid Glass UI. |
 | <img src="tiktoksnap.png" alt="TikTokSnap" width="64" height="64" /> | **SnapTiktok** | Web tool for downloading TikTok content. |
 | <img src="snapinsta.png" alt="SnapInsta" width="64" height="64" /> | **SnapInsta** | Web tool for downloading Instagram content. |
 
