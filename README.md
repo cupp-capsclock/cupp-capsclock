@@ -102,3 +102,4 @@ If you have an idea, open an issue or reach out — I'd love to hear it.
 <p align="center">⭐ If you like my projects, a star on GitHub means a lot!</p>
 
 <p align="center"><sub>Turning random ideas into working projects. ⚡</sub></p>
+
