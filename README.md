@@ -31,10 +31,10 @@ I like projects that start small and simple, then grow through real feedback. Wh
 
 | Icon | Project | Description |
 |:---:|---|---|
-| <img src="cuptune.png" alt="CupTune" width="64" height="64" /> | **CupTune** | Mobile-first music discovery and playback web app (PWA) with synced lyrics, local audio support, and a Liquid Glass UI. |
-| <img src="tiktoksnap.png" alt="TikTokSnap" width="64" height="64" /> | **SnapTiktok** | Web tool for downloading TikTok content. |
-| <img src="snapinsta.png" alt="SnapInsta" width="64" height="64" /> | **SnapInsta** | Web tool for downloading Instagram content. |
-| <img src="snapfb.png" alt="SnapFB" width="64" height="64" /> | **SnapFB** | Web tool for downloading Facebook content. |
+| <img src="https://raw.githubusercontent.com/cupp-capsclock/cupp-capsclock/main/cuptune.png?v=2" alt="CupTune" width="64" height="64" /> | **CupTune** | Mobile-first music discovery and playback web app (PWA) with synced lyrics, local audio support, and a Liquid Glass UI. |
+| <img src="https://raw.githubusercontent.com/cupp-capsclock/cupp-capsclock/main/tiktoksnap.png?v=2" alt="SnapTiktok" width="64" height="64" /> | **SnapTiktok** | Web tool for downloading TikTok content. |
+| <img src="https://raw.githubusercontent.com/cupp-capsclock/cupp-capsclock/main/snapinsta.png?v=2" alt="SnapInsta" width="64" height="64" /> | **SnapInsta** | Web tool for downloading Instagram content. |
+| <img src="https://raw.githubusercontent.com/cupp-capsclock/cupp-capsclock/main/snapfb.png?v=2" alt="SnapFB" width="64" height="64" /> | **SnapFB** | Web tool for downloading Facebook content. |
 
 More projects are available at **[github.com/mkdircup](https://github.com/mkdircup)**.
 
@@ -61,7 +61,7 @@ More projects are available at **[github.com/mkdircup](https://github.com/mkdirc
 
 ## 🔭 Currently
 
-- 🛠️ Building and improving **CupTune**, **TikTokSnap**, **SnapInsta**, and **SnapFB**
+- 🛠️ Building and improving **CupTune**, **SnapTiktok**, **SnapInsta**, and **SnapFB**
 - ⚡ Focused on performance, UI polish, and clean architecture
 - 📖 Learning more about advanced Next.js patterns and TypeScript
 - 🎨 Experimenting with glass-style UI and smooth micro-interactions
@@ -102,4 +102,3 @@ If you have an idea, open an issue or reach out — I'd love to hear it.
 <p align="center">⭐ If you like my projects, a star on GitHub means a lot!</p>
 
 <p align="center"><sub>Turning random ideas into working projects. ⚡</sub></p>
-
