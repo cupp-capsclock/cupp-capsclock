@@ -10,7 +10,6 @@
 
 <p align="center">
   <a href="https://github.com/mkdircup"><img src="https://img.shields.io/badge/GitHub-mkdircup-181717?logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://cuptunees.vercel.app"><img src="https://img.shields.io/badge/CupTune-Live_Demo-0e75b6?logo=vercel&logoColor=white" alt="CupTune Live Demo" /></a>
   <img src="https://komarev.com/ghpvc/?username=mkdircup&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
   <img src="https://img.shields.io/badge/Status-Open_to_Collaborate-2ea44f?style=flat&logo=githubsponsors&logoColor=white" alt="Open to Collaborate" />
 </p>
@@ -31,7 +30,6 @@ I like projects that start small and simple, then grow through real feedback. Wh
 
 | Icon | Project | Description |
 |:---:|---|---|
-| <img src="https://raw.githubusercontent.com/cupp-capsclock/cupp-capsclock/main/cuptune.png?v=2" alt="CupTune" width="64" height="64" /> | **CupTune** | Mobile-first music discovery and playback web app (PWA) with synced lyrics, local audio support, and a Liquid Glass UI. |
 | <img src="https://raw.githubusercontent.com/cupp-capsclock/cupp-capsclock/main/tiktoksnap.png?v=2" alt="SnapTiktok" width="64" height="64" /> | **SnapTiktok** | Web tool for downloading TikTok content. |
 | <img src="https://raw.githubusercontent.com/cupp-capsclock/cupp-capsclock/main/snapinsta.png?v=2" alt="SnapInsta" width="64" height="64" /> | **SnapInsta** | Web tool for downloading Instagram content. |
 | <img src="https://raw.githubusercontent.com/cupp-capsclock/cupp-capsclock/main/snapfb.png?v=2" alt="SnapFB" width="64" height="64" /> | **SnapFB** | Web tool for downloading Facebook content. |
@@ -61,7 +59,7 @@ More projects are available at **[github.com/mkdircup](https://github.com/mkdirc
 
 ## 🔭 Currently
 
-- 🛠️ Building and improving **CupTune**, **SnapTiktok**, **SnapInsta**, and **SnapFB**
+- 🛠️ Building and improving **SnapTiktok**, **SnapInsta**, and **SnapFB**
 - ⚡ Focused on performance, UI polish, and clean architecture
 - 📖 Learning more about advanced Next.js patterns and TypeScript
 - 🎨 Experimenting with glass-style UI and smooth micro-interactions
@@ -94,7 +92,6 @@ If you have an idea, open an issue or reach out — I'd love to hear it.
 
 <p align="left">
   <a href="https://github.com/mkdircup"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://cuptunees.vercel.app"><img src="https://img.shields.io/badge/CupTune-Live_Demo-0e75b6?style=for-the-badge&logo=vercel&logoColor=white" alt="CupTune" /></a>
 </p>
 
 ---
